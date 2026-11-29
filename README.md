@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Run a Full Open-Source CMS Inside Your Own AWS #shorts #opensource #cms #aws #webiny #graphql](https://www.youtube.com/shorts/r9C_6nwYPV0)
 - [1K Stars: Codex Takes Over When Claude Code Hits Its Limit #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/kBNaUI_1BCM)
 - [Review Every Agent Memory Before Saving with MemoSync #shorts #AI #Agents #MemoryManagement](https://www.youtube.com/shorts/MiSauq-wswM)
 - [Crit Puts Coding Agent Reviews In Your Browser #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/Crm5KdhR7V8)
 - [This Repo Lets Claude Watch Videos, Not Just Subtitles #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/Xj7cU0M3dHw)
-- [Clone 11-Platform Bot Repo Today: Discord, Slack, WeChat #shorts #AI #LLMs #Bots #Discord #Slack](https://www.youtube.com/shorts/FN3ijQymhqw)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
