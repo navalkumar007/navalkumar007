@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [2047 Star Repo Finds LLM Vulnerabilities #shorts #ai #llm #security #hacking #opensource](https://www.youtube.com/shorts/_YSvEVcNjBY)
+- [25k Stars, But DeepSeek Plugins Run With Your Access #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/3vrkziLJHkE)
+- [4.9K Star Repo: OpenAgentsControl Makes Agents Ask First #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/Wci158LYKwo)
 - [Create Apps in Seconds with Lowdefy&#39;s 70+ React Components #shorts #lowdefy #ai #appgeneration](https://www.youtube.com/shorts/g2Pgc_OYIJE)
 - [Run Skylos On Your Code To Catch Mistakes Before Merge #shorts #ai #code #testing #skylos](https://www.youtube.com/shorts/dT5bhnnqgBs)
-- [This Free Memory Engine Makes Claude Code Remember You #shorts #free #memory #engine #Claude](https://www.youtube.com/shorts/lb5uQieHpiU)
-- [Expo&#39;s Exact Lets AI Agents Test Your App Everywhere #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/c0qbU1OnqFE)
-- [Run a Full Open-Source CMS Inside Your Own AWS #shorts #opensource #cms #aws #webiny #graphql](https://www.youtube.com/shorts/r9C_6nwYPV0)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
