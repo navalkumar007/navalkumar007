@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Mobile IDE on Phone, No Root Needed: Mobile Harness #shorts #androiddevelopment #mobileide](https://www.youtube.com/shorts/Lt32az-O_cg)
 - [2047 Star Repo Finds LLM Vulnerabilities #shorts #ai #llm #security #hacking #opensource](https://www.youtube.com/shorts/_YSvEVcNjBY)
 - [25k Stars, But DeepSeek Plugins Run With Your Access #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/3vrkziLJHkE)
 - [4.9K Star Repo: OpenAgentsControl Makes Agents Ask First #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/Wci158LYKwo)
 - [Create Apps in Seconds with Lowdefy&#39;s 70+ React Components #shorts #lowdefy #ai #appgeneration](https://www.youtube.com/shorts/g2Pgc_OYIJE)
-- [Run Skylos On Your Code To Catch Mistakes Before Merge #shorts #ai #code #testing #skylos](https://www.youtube.com/shorts/dT5bhnnqgBs)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
