@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Cisco&#39;s 1.1K-Star Scanner Hunts Poisoned MCP Tools #shorts #cisco #mcp #ai #scanner #security](https://www.youtube.com/shorts/1kf7vQWeozg)
 - [Repo Forensics Catches 47 Invisible Characters in an AI Skill #shorts #AI #Security #RepoForensics](https://www.youtube.com/shorts/V-7dz7bjNJg)
 - [No GPU, 8 GB of RAM: A 27B LLM at 17-20 Tokens/s &lpar;2.2K Stars&rpar; #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/T_5j8V3HjoM)
 - [Replay 30 Days Of Your AI Agent Sessions With Stroq Audit #shorts #stroq #ai #agent #audit #keys](https://www.youtube.com/shorts/5WBEvXp3xhw)
 - [Mobile IDE on Phone, No Root Needed: Mobile Harness #shorts #androiddevelopment #mobileide](https://www.youtube.com/shorts/Lt32az-O_cg)
-- [2047 Star Repo Finds LLM Vulnerabilities #shorts #ai #llm #security #hacking #opensource](https://www.youtube.com/shorts/_YSvEVcNjBY)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
