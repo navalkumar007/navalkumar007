@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [3.5K Stars: EchoBird&#39;s 20-Model Router Has a Codex Catch #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/AzQjEWoDGv0)
 - [Agentmemory: 30K Stars of Memory for Coding Agents #shorts #ai #persistentmemory #agents #tooling](https://www.youtube.com/shorts/26JJ17A0e_w)
 - [CLI-Anything: 67K Stars, LibreOffice as Agent Commands #shorts #AI #Automation #Python #LibreOffice](https://www.youtube.com/shorts/OVX4e1B9Crc)
 - [This 28K-Star Plan File Survives /clear and Compaction #shorts #AI #Agent #GitHub #Markdown #Plan](https://www.youtube.com/shorts/RIDEN9gE7D0)
 - [Cisco&#39;s 1.1K-Star Scanner Hunts Poisoned MCP Tools #shorts #cisco #mcp #ai #scanner #security](https://www.youtube.com/shorts/1kf7vQWeozg)
-- [Repo Forensics Catches 47 Invisible Characters in an AI Skill #shorts #AI #Security #RepoForensics](https://www.youtube.com/shorts/V-7dz7bjNJg)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
