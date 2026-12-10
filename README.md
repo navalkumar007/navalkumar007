@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Host Your Own 14k-Star AI Bot with OpenBot #shorts #AI #OpenSource #ChatBots #Kubernetes](https://www.youtube.com/shorts/BTCXOcuAzSY)
 - [55K-Star Strata Runs Big AI Models on a 6 GB GPU or 16 GB Mac #shorts #AI #GraphicsCard #Mac](https://www.youtube.com/shorts/AV0rvnyAX_U)
 - [23.9K-Star ARTEX: Self-Hosted AI Pentesting With Model Rotation #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/rNUW0XC-DFI)
 - [Host 10K-Star AI Agents on Your Team Server #shorts #aiagents #selfhosted #automation](https://www.youtube.com/shorts/K3zrJVOCBHo)
 - [3.5K Stars: EchoBird&#39;s 20-Model Router Has a Codex Catch #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/AzQjEWoDGv0)
-- [Agentmemory: 30K Stars of Memory for Coding Agents #shorts #ai #persistentmemory #agents #tooling](https://www.youtube.com/shorts/26JJ17A0e_w)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
