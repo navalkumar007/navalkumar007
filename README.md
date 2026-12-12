@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [AI Agent Orders a Waymo on a Real iPhone &lpar;6.8K Stars&rpar; #shorts #AI #Android #PhoneMirroring #Agent](https://www.youtube.com/shorts/__KifSYKi-8)
 - [2.2K Star Repo: Run Claude Code 17x Cheaper With DeepSeek #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/EetQwzQbxSU)
 - [8.1K-Star Decepticon: A Red-Team AI Agent in Your Terminal #shorts #hacking #redteam #terminal](https://www.youtube.com/shorts/QlDzC5BMXog)
 - [Free Local Repo Clipped an 85-Minute Stream in 97 Seconds #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/JmZ22GviEAc)
 - [Host Your Own 14k-Star AI Bot with OpenBot #shorts #AI #OpenSource #ChatBots #Kubernetes](https://www.youtube.com/shorts/BTCXOcuAzSY)
-- [55K-Star Strata Runs Big AI Models on a 6 GB GPU or 16 GB Mac #shorts #AI #GraphicsCard #Mac](https://www.youtube.com/shorts/AV0rvnyAX_U)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
