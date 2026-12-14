@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Engineers Trust AI-Built Workflows After 18k Stars #shorts #ai #automation #engineering #windmill](https://www.youtube.com/shorts/wM1OvKvy8zY)
 - [18K Stars: Run Any Model Inside Claude Code With opencodex #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/C0gdIS80VIc)
 - [47K-Star SiYuan: Run Your Own Notes Workspace With AI Agents #shorts #ai #workspace #selfhosted](https://www.youtube.com/shorts/CIS0M1SaxVY)
 - [AI Agents Get Code Memory with Zero LLM Calls #shorts #AI #Code #Memtrace](https://www.youtube.com/shorts/EsLlwChmqNo)
 - [AI Agent Orders a Waymo on a Real iPhone &lpar;6.8K Stars&rpar; #shorts #AI #Android #PhoneMirroring #Agent](https://www.youtube.com/shorts/__KifSYKi-8)
-- [2.2K Star Repo: Run Claude Code 17x Cheaper With DeepSeek #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/EetQwzQbxSU)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
