@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [TestSprite CLI Fixes Bugs Automatically with 89% Accuracy #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/HfQp87OOQyE)
 - [SkillHawk Flags Dangerous AI Agent Skills Before They Run #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/g64S3l3u2pU)
 - [Run 14K Star Quant Trading Stack in One Installer Command #shorts #quanttrading #selfhosted #docker](https://www.youtube.com/shorts/BSCCBUF-D7Q)
 - [Engineers Trust AI-Built Workflows After 18k Stars #shorts #ai #automation #engineering #windmill](https://www.youtube.com/shorts/wM1OvKvy8zY)
 - [18K Stars: Run Any Model Inside Claude Code With opencodex #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/C0gdIS80VIc)
-- [47K-Star SiYuan: Run Your Own Notes Workspace With AI Agents #shorts #ai #workspace #selfhosted](https://www.youtube.com/shorts/CIS0M1SaxVY)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
