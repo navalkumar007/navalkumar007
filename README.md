@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Run Android Apps With Your 11K Star AI Agent #shorts #mobilemc #claudecode #android](https://www.youtube.com/shorts/GUjLa7yKSAM)
 - [Skip OpusClip: 23K Star AutoClip Clones Styles in 60 Secs #shorts #opensource #ai #cloning](https://www.youtube.com/shorts/0qf7HlVj-9A)
 - [TestSprite CLI Fixes Bugs Automatically with 89% Accuracy #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/HfQp87OOQyE)
 - [SkillHawk Flags Dangerous AI Agent Skills Before They Run #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/g64S3l3u2pU)
 - [Run 14K Star Quant Trading Stack in One Installer Command #shorts #quanttrading #selfhosted #docker](https://www.youtube.com/shorts/BSCCBUF-D7Q)
-- [Engineers Trust AI-Built Workflows After 18k Stars #shorts #ai #automation #engineering #windmill](https://www.youtube.com/shorts/wM1OvKvy8zY)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
