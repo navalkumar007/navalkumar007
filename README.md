@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [TRY 6 AI RUNTIMES NOW: Hermes Leads With Most Choices #shorts #AI #Agents #Runtimes #Hermes #Android](https://www.youtube.com/shorts/3slMXnKH4nw)
 - [This Repo Turns Your Books Into On-Demand Agent Skills #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/ZqnI_BScq7A)
 - [ServerBox Keeps SSH, 9K Star App Running Closed! #shorts #ai #server #monitoring](https://www.youtube.com/shorts/vunwdolkqFc)
 - [AI Prepares Team Work in 1 Prompt: 180K Stars #shorts #AI #GitHub #Automation #Code](https://www.youtube.com/shorts/utB2KebLYuc)
 - [Turn One Prompt Into A Full Godot Game With This 15K Repo #shorts #AI #GameDev #GodotEngine](https://www.youtube.com/shorts/G_fgPjcWutE)
-- [Run Android Apps With Your 11K Star AI Agent #shorts #mobilemc #claudecode #android](https://www.youtube.com/shorts/GUjLa7yKSAM)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
