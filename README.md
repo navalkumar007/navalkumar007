@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [3.8K Stars Run AI On Your Phone #shorts #ai #opensource #offgrid](https://www.youtube.com/shorts/dxUNNwMoIiY)
 - [Run AI Bots In 10K-Star Repo #shorts #ai #bots #repo #chat #ds](https://www.youtube.com/shorts/5WesLU504Zw)
 - [9K-Star AIClient2API Routes Claude and Codex Through One Proxy #shorts #ai #selfhosted #proxy](https://www.youtube.com/shorts/9zlHiLmL42Q)
 - [2K Star Repo Puts AI Agents + Computers in One Workspace #shorts #ai #agents #workspace #girru](https://www.youtube.com/shorts/7zTF5d7cwd4)
 - [15K Star Repo Adds 41 FFmpeg Tools To Coding Agents #shorts #github #coding #agents #ffmpeg](https://www.youtube.com/shorts/31HATyz85Zo)
-- [TRY 6 AI RUNTIMES NOW: Hermes Leads With Most Choices #shorts #AI #Agents #Runtimes #Hermes #Android](https://www.youtube.com/shorts/3slMXnKH4nw)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
