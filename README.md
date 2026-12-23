@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Ask Your Health Data Questions, Get Charts Back &lpar;2K Stars&rpar; #shorts #AIModel #HealthData #Docker](https://www.youtube.com/shorts/In3qg5Bi6Tw)
 - [LLM Space Debugs Your Agent Failures Step by Step #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/0LiVmEonpq4)
 - [Turn One Walkthrough into a README GIF and Video #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/FvnUb-KDVa4)
 - [3.8K Stars Run AI On Your Phone #shorts #ai #opensource #offgrid](https://www.youtube.com/shorts/dxUNNwMoIiY)
 - [Run AI Bots In 10K-Star Repo #shorts #ai #bots #repo #chat #ds](https://www.youtube.com/shorts/5WesLU504Zw)
-- [9K-Star AIClient2API Routes Claude and Codex Through One Proxy #shorts #ai #selfhosted #proxy](https://www.youtube.com/shorts/9zlHiLmL42Q)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
