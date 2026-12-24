@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Minimail: AI Manages All Your Gmails From One Inbox #shorts #minimail #gmail #ai #claudes #keyboard](https://www.youtube.com/shorts/JPq21JjY-mg)
 - [Redirect OpenAI to Basalt Local Server #shorts #openai #anthropic #basalt](https://www.youtube.com/shorts/5tw7wT21fUQ)
 - [Ask Your Health Data Questions, Get Charts Back &lpar;2K Stars&rpar; #shorts #AIModel #HealthData #Docker](https://www.youtube.com/shorts/In3qg5Bi6Tw)
 - [LLM Space Debugs Your Agent Failures Step by Step #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/0LiVmEonpq4)
 - [Turn One Walkthrough into a README GIF and Video #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/FvnUb-KDVa4)
-- [3.8K Stars Run AI On Your Phone #shorts #ai #opensource #offgrid](https://www.youtube.com/shorts/dxUNNwMoIiY)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
