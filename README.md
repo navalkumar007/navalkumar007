@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [One Command Runs n8n Plus a Local AI Stack &lpar;15K Stars&rpar; #shorts #ai #docker #n8n #agents #github](https://www.youtube.com/shorts/bV5sagHJk-Y)
 - [Let an AI Agent Find the Cheapest Expedia Rental &lpar;10K Stars&rpar; #shorts #ai #mobilerun #automation](https://www.youtube.com/shorts/DnxQEWGVkH4)
 - [60FPS Animated Films in 20 Lines: Code-Gen Magic #shorts #AI #Animation #CodeGeneration](https://www.youtube.com/shorts/27NiznQPufw)
 - [542-Lesson AI Course Turns Agent Into Tutor #shorts #ai #course #coding #tutor #engineering](https://www.youtube.com/shorts/ljxRScpc9nE)
 - [AI Agent Builds and Refines 3D Scenes in Blender &lpar;2.8K Stars&rpar; #shorts #AI #3D #Blender #DreamLoop](https://www.youtube.com/shorts/1ImADCsCDSY)
-- [AI Agent Shops Past Bot Detection: 13K-Star SeleniumBase #shorts #ai #seleniumbase #shoppingbots](https://www.youtube.com/shorts/sey3j0O5qg4)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
