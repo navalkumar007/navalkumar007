@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [AI Agents Download TikTok Watermark-Free, 22K Stars! #shorts #GitHub #AI #TikTok](https://www.youtube.com/shorts/wrCpNyduyJs)
+- [Passenger Rewinds .NET Exceptions #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/uQ9WyefMh0c)
 - [Run AI Agents In Your Browser W/ 29K Stars #shorts #AI #Agents #Chrome](https://www.youtube.com/shorts/qg80a-cEovQ)
 - [Trishul Finds Exploits Vibe Coding Misses #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/tz2u05ufp04)
 - [Open-Source Model Learns 45 Exchanges, Predicts Trading #shorts #openai #trading #predictivemodeling](https://www.youtube.com/shorts/10QuS6GcK_g)
-- [Free SEO Claude Scripts: 91 Skills Rated 1.5K Stars #shorts #seo #claudeai #scripting #googleseo](https://www.youtube.com/shorts/RluYcqrT4ac)
-- [One Command Runs n8n Plus a Local AI Stack &lpar;15K Stars&rpar; #shorts #ai #docker #n8n #agents #github](https://www.youtube.com/shorts/bV5sagHJk-Y)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
