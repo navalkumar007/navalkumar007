@@ -45,11 +45,11 @@ I am inquisitive by nature about all things technology. Creating content has alw
 
 ## 📺 My Videos:
 <!-- YOUTUBE:START-->
+- [Vibe Audit Flags an Unguarded Refund Route #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/kigz7N8KKDc)
 - [10K Stars: OpenShorts Turns Long Talks Into Vertical Clips #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/BOY7kQlB4Sw)
 - [9K Star AI Designs Your Agent Team #shorts #ai #agent #writing #coding #productivity](https://www.youtube.com/shorts/YC2RXEz_5LE)
 - [Switch Claude Code and Codex in One Terminal Window #shorts #AI #Coding #Terminal #GitHub](https://www.youtube.com/shorts/3-060AoRhjI)
 - [AI Agents Download TikTok Watermark-Free, 22K Stars! #shorts #GitHub #AI #TikTok](https://www.youtube.com/shorts/wrCpNyduyJs)
-- [Passenger Rewinds .NET Exceptions #shorts #AI #AITools #TechNews](https://www.youtube.com/shorts/uQ9WyefMh0c)
 <!-- YOUTUBE:END-->
 
 ## 💻 Tech Stack:
